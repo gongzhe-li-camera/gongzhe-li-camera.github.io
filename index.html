@@ -3,73 +3,103 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>MEYE66 | Computer Vision</title>
-  <meta name="description" content="MEYE66's personal homepage. Research interests and projects in computer vision, HDR imaging and stereo matching.">
+  <title>Gongzhe Li | CUHK-Shenzhen</title>
+  <meta name="description" content="Gongzhe Li, Ph.D. student at The Chinese University of Hong Kong, Shenzhen. Research in HDR computational imaging, camera control and neural rendering.">
   <link rel="canonical" href="https://gongzhe-li-camera.github.io/">
   <link rel="icon" href="aperture.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=academic">
 </head>
-<body id="about">
-  <header>
-    <a class="home" href="#about" aria-label="MEYE66 home"><img src="aperture.svg" alt="" width="32" height="32"></a>
-    <nav aria-label="Main navigation">
-      <a href="#about">About</a>
-      <a href="#research">Research</a>
-      <a href="#projects">Projects</a>
-    </nav>
-    <a class="github" href="https://github.com/MEYE66" aria-label="MEYE66 on GitHub">
-      <svg width="19" height="19" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
-        <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38l-.01-1.49c-2.23.48-2.69-1.08-2.69-1.08-.36-.92-.89-1.17-.89-1.17-.73-.5.05-.49.05-.49.8.06 1.23.83 1.23.83.71 1.22 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.65-.89-3.65-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.22 2.2.82A7.65 7.65 0 0 1 8 3.73c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.66 3.95.29.25.54.74.54 1.49l-.01 2.32c0 .21.15.46.55.38C13.71 14.53 16 11.54 16 8c0-4.42-3.58-8-8-8Z"/>
-      </svg>
-      <span>GitHub</span>
-    </a>
-  </header>
-
+<body id="home">
+  <nav aria-label="Main navigation">
+    <a href="#home">Home</a>
+    <a href="#biography">Biography</a>
+    <a href="#publications">Publications</a>
+    <a href="#awards">Awards</a>
+    <a href="#service">Services</a>
+  </nav>
   <main>
-    <section class="profile" aria-labelledby="name">
+    <header>
       <div>
-        <h1 id="name">MEYE66</h1>
-        <a class="affiliation" href="https://www.cuhk.edu.cn/en">The Chinese University of Hong Kong, Shenzhen</a>
-        <p class="location">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
-            <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/>
-            <circle cx="12" cy="10" r="2.8"/>
-          </svg>
-          Shenzhen, China
-        </p>
+        <h1>Gongzhe Li</h1>
+        <p>Ph.D. Student in Computer Science and Technology<br>
+        <a href="https://www.cuhk.edu.cn/en">The Chinese University of Hong Kong, Shenzhen</a>, China<br>
+        Email: <a href="mailto:gongzheli1@link.cuhk.edu.cn">gongzheli1@link.cuhk.edu.cn</a></p>
+        <div class="profiles">[<a href="https://github.com/MEYE66">GitHub</a>]</div>
       </div>
-      <img class="skyline" src="shenzhen.jpg" alt="" width="1000" height="562">
+      <img src="shenzhen.jpg" alt="" width="1000" height="562">
+    </header>
+
+    <section id="biography">
+      <h2>Biography</h2>
+      <p>I am a Ph.D. student at The Chinese University of Hong Kong, Shenzhen, advised by Prof. Qilin Sun. I received my M.S. in Control Science and Engineering from Beihang University in 2022 and my B.Eng. in Electronic Information Engineering from Shandong University in 2020.</p>
+      <p>My research focuses on high dynamic range (HDR) computational imaging. I study how cameras can adjust exposure and process raw sensor data to help vision systems detect objects and estimate depth in scenes with bright highlights and deep shadows. I also work on imaging simulation, neural reconstruction and neural rendering.</p>
     </section>
 
-    <section id="research" aria-labelledby="research-title">
-      <h2 id="research-title">Research Interests</h2>
-      <p>I’m interested in computer vision and computational imaging, particularly how to preserve detail in high dynamic range images and estimate depth from stereo image pairs.</p>
+    <section id="news">
+      <h2>News</h2>
+      <ul class="news">
+        <li><time datetime="2026-10">[10/2026]</time> I joined ByteDance PICO as a research intern working on imaging for smart glasses.</li>
+        <li><time datetime="2026-03">[03/2026]</time> Our paper on image correction and rectangling appeared in the proceedings of AAAI 2026.</li>
+      </ul>
     </section>
 
-    <!-- Add publications and experience here when the details are ready. -->
-    <section id="projects" aria-labelledby="projects-title">
-      <h2 id="projects-title">Selected Projects</h2>
-      <article>
-        <h3>Real-Time Scene-Adaptive Tone Mapping for HDR Object Detection</h3>
-        <p>This method converts high dynamic range camera data into images that standard object detectors can process, even in scenes with bright highlights and deep shadows.</p>
-        <div class="links">
-          <a href="https://proceedings.neurips.cc/paper_files/paper/2025/file/8c83381162f247df48f101b3aaa7c440-Paper-Conference.pdf">Paper (NeurIPS 2025)</a>
-          <a href="https://github.com/MEYE66/Real-Time-Scene-Adaptive-Tone-Mapping-for-High-Dynamic-Range-Object-Detection" aria-label="Code for HDR object detection">Code</a>
-        </div>
-      </article>
-      <article>
-        <h3>OpenStereo</h3>
-        <p>A framework for training and comparing stereo matching models across multiple datasets.</p>
-        <div class="links">
-          <a href="https://github.com/MEYE66/OpenStereo" aria-label="Code for OpenStereo">Code</a>
-        </div>
-      </article>
+    <section id="publications">
+      <h2>Selected Publications</h2>
+      <ul class="papers">
+        <li>
+          <strong>Rectification Reimagined: A Unified Mamba Model for Image Correction and Rectangling with Prompts</strong><br>
+          Linwei Qiu, <strong>Gongzhe Li</strong>, Xiaozhe Zhang, Qilin Sun, Fengying Xie<br>
+          AAAI Conference on Artificial Intelligence (<strong>AAAI</strong>), 2026.
+          [<a href="https://doi.org/10.1609/aaai.v40i10.37811">Paper</a>]
+        </li>
+        <li>
+          <strong>Real-Time Scene-Adaptive Tone Mapping for High-Dynamic Range Object Detection</strong><br>
+          <strong>Gongzhe Li</strong>, Linwei Qiu, Peibei Cao, Fengying Xie, Xiangyang Ji, Qilin Sun<br>
+          Advances in Neural Information Processing Systems (<strong>NeurIPS</strong>), 2025.
+          [<a href="https://proceedings.neurips.cc/paper_files/paper/2025/file/8c83381162f247df48f101b3aaa7c440-Paper-Conference.pdf">PDF</a>]
+          [<a href="https://github.com/MEYE66/Real-Time-Scene-Adaptive-Tone-Mapping-for-High-Dynamic-Range-Object-Detection">Code</a>]
+        </li>
+        <li>
+          <strong>Unsupervised Deep Image Stitching for Remote Sensing: Aligning Features Across Large-Scale Geometric Distortions</strong><br>
+          Linwei Qiu, Chang Liu, <strong>Gongzhe Li</strong>, Xiaomeng Dong, Fengying Xie, Zhenwei Shi<br>
+          IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing (<strong>JSTARS</strong>), 2025.
+          [<a href="https://doi.org/10.1109/JSTARS.2025.3609808">Paper</a>]
+        </li>
+        <li>
+          <strong>Multi-Frame Super-Resolution With Raw Images Via Modified Deformable Convolution</strong><br>
+          <strong>Gongzhe Li</strong>, Linwei Qiu, Haopeng Zhang, Fengying Xie, Zhiguo Jiang<br>
+          IEEE International Conference on Acoustics, Speech and Signal Processing (<strong>ICASSP</strong>), 2022.
+          <strong class="highlight">Oral</strong>
+          [<a href="https://doi.org/10.1109/ICASSP43922.2022.9747407">Paper</a>]
+        </li>
+        <li>
+          <strong>A Two-Stage Shake-Shake Network for Long-Tailed Recognition of SAR Aerial View Objects</strong><br>
+          <strong>Gongzhe Li</strong>, Linpeng Pan, Linwei Qiu, Zhiwen Tan, Fengying Xie, Haopeng Zhang<br>
+          IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (<strong>CVPRW</strong>), 2022.
+          [<a href="https://openaccess.thecvf.com/content/CVPR2022W/PBVS/papers/Li_A_Two-Stage_Shake-Shake_Network_for_Long-Tailed_Recognition_of_SAR_Aerial_CVPRW_2022_paper.pdf">PDF</a>]
+        </li>
+      </ul>
     </section>
+
+    <section id="awards">
+      <h2>Awards</h2>
+      <ul class="awards">
+        <li>Outstanding Scholarship, CUHK-Shenzhen, 2023, 2024 and 2025</li>
+        <li>Duan Yongping Research Scholarship, CUHK-Shenzhen, 2025</li>
+        <li>Best Paper Award, CVPR Workshop on Perception Beyond the Visible Spectrum (PBVS), 2022</li>
+        <li>Second Place, CVPR NTIRE Challenge, 2021</li>
+      </ul>
+    </section>
+
+    <section id="service">
+      <h2>Academic Services</h2>
+      <p><strong>Journal reviewer:</strong> IEEE Transactions on Image Processing (TIP), IEEE Transactions on Computational Imaging (TCI).</p>
+      <p><strong>Conference reviewer:</strong> CVPR, NeurIPS, AAAI.</p>
+    </section>
+    <footer>
+      <a href="https://github.com/MEYE66/OpenStereo">OpenStereo</a>
+      <a href="https://github.com/gongzhe-li-camera/gongzhe-li-camera.github.io">Site source</a>
+    </footer>
   </main>
-
-  <footer>
-    <span>© MEYE66</span>
-    <a href="https://github.com/gongzhe-li-camera/gongzhe-li-camera.github.io">Site source</a>
-  </footer>
 </body>
 </html>
